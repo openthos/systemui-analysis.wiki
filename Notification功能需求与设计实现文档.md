@@ -1,16 +1,15 @@
 # Notification功能需求与设计实现文档
 
 内容：
-
 * 项目简介
 * 功能需求
-* 存在问题
 * 项目进展
+* 存在问题
 * 设计实现
 
 
 # 项目简介
-　本项目属于Openthos开源项目的子项目，主要是基于Android SystemUI里面的Notification功能，x86ＰＣ机器的用户实际应用场景，进行界面的深度定制和功能拓展。
+　本项目属于Openthos开源项目的子项目，主要是基于Android SystemUI里面的Notification功能，x86 PC机器的用户实际应用场景，进行界面的深度定制和功能拓展。
 
 # 功能需求
 | 完成 	| 描述 	| 模块 	| 完成度 |
@@ -35,17 +34,6 @@
 | √ 	| 开始菜单我的电脑 | 设置 | 功能 | 100% |
 | √ 	| 状态栏常用软件 | 功能| 100% |
 
-# 存在问题
-| 简述  | 类别  | 备注 |
-| ---- |------- |:---------|
-| 调用系统锁屏功能在同方笔记本T43u 和同方台式机精锐x700无效（待调研） | bug | https://dev.openthos.org/zentao/zentao/bug-view-182.html |
-|  开始菜单点击电源弹出的dialog无法覆盖全屏(同多窗口有关待调研) | bug | https://dev.openthos.org/zentao/zentao/bug-view-194.html |
-|  Systemui 状态栏中源WIFI逻辑比较复杂需要调研 	| bug | https://dev.openthos.org/zentao/zentao/bug-view-100.html
-| Systemui与DocumentsUI 需要进行跨项目数据交互 并变更DocumentsUI数据库的内容 功能难度系数高比较耗时 | bug |	https://dev.openthos.org/zentao/zentao/bug-view-56.html |
-重置Systemui通知栏 	功能 	功能优先级未开始，需要底层人员协助
-扩展Systemui 输入法 	功能 	功能优先级未开始
-扩展Systemui 电量 	功能 	功能优先级未开始
-
 # 项目进展
 
 - 2016/03/21-2016/04/15
@@ -69,5 +57,15 @@
   * 刘畅
     * 实现的function 有我的电脑，设置，电源中的关机，重启，和锁定。
 
+# 存在问题
+| 简述  | 类别  | 备注 |
+| ---- |------- |:---------|
+| 调用系统锁屏功能在同方笔记本T43u 和同方台式机精锐x700无效（待调研） | bug | https://dev.openthos.org/zentao/zentao/bug-view-182.html |
+|  开始菜单点击电源弹出的dialog无法覆盖全屏(同多窗口有关待调研) | bug | https://dev.openthos.org/zentao/zentao/bug-view-194.html |
+|  Systemui 状态栏中源WIFI逻辑比较复杂需要调研 	| bug | https://dev.openthos.org/zentao/zentao/bug-view-100.html
+| Systemui与DocumentsUI 需要进行跨项目数据交互 并变更DocumentsUI数据库的内容 功能难度系数高比较耗时 | bug |	https://dev.openthos.org/zentao/zentao/bug-view-56.html |
+| 重置Systemui通知栏 	| 功能 | 功能优先级未开始，需要底层人员协助|
+| 扩展Systemui 输入法 	| 功能 |	功能优先级未开始|
+| 扩展Systemui 电量 	| 功能 | 功能优先级未开始|
 
 # 设计实现
